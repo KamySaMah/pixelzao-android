@@ -62,7 +62,9 @@ E tem surpresa em datas como Natal, Ano Novo, Carnaval e festas juninas.
 
 ## Veja em movimento
 
-<a href="video/pixelzao-celular.mp4"><img src="imagens/video.jpg" width="300" alt="Assistir ao vídeo do Pixelzão"></a>
+<img src="imagens/demonstracao.webp" width="300" alt="Demonstração do Pixelzão: cenários do Brasil, troca de hora e cenário criado com foto">
+
+[Baixar o vídeo completo, com som](../../raw/main/video/pixelzao-celular.mp4) (1min38, 9 MB)
 
 ## Como instalar
 
@@ -86,4 +88,4 @@ Este espaço é para conhecer e baixar o app, por isso o código não está incl
 
 Previsão, ar e mar: [Open-Meteo](https://open-meteo.com) (CC BY 4.0). Avisos: INMET. O app não representa o governo nem tem vínculo com ele. Fontes Jersey 10 e Tiny5, [licença OFL](licencas).
 
-Criado no Rio de Janeiro por [@brenoleal.dsgn](https://www.instagram.com/brenoleal.dsgn). © 2026
+Ideia, direção e design: [@brenoleal.dsgn](https://www.instagram.com/brenoleal.dsgn), no Rio de Janeiro. Código desenvolvido com ajuda de IA (Claude). © 2026
