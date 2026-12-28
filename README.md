@@ -8,7 +8,7 @@ Para Android. Grátis, sem anúncios e com menos de 400 KB.
 
 *Pixel art weather app for Android, with 36 living scenes of Brazil that follow your city, the time of day and the weather. Free, no ads, 355 KB. App in Portuguese.*
 
-**[Baixar o APK 2.0.4](../../releases/latest)** · [Versão para Windows e Mac](../../../pixelzao-desktop)
+**[Baixar o APK 2.0.4](../../raw/main/baixar/Pixelzao-2.0.4.apk)** · [Novidades](baixar) · [Versão para Windows e Mac](../../../pixelzao-desktop)
 
 ## Muito movimento, pouco peso
 
@@ -66,7 +66,7 @@ E tem surpresa em datas como Natal, Ano Novo, Carnaval e festas juninas.
 
 ## Como instalar
 
-1. No celular, abra a [página de downloads](../../releases/latest) e toque em `Pixelzao-2.0.4.apk`.
+1. No celular, toque em [Pixelzao-2.0.4.apk](../../raw/main/baixar/Pixelzao-2.0.4.apk) e espere baixar.
 2. O Android vai pedir para permitir apps dessa fonte. Autorize e toque em instalar.
 3. Abra, busque sua cidade ou use a localização.
 
